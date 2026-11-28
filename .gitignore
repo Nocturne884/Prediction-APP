@@ -1,0 +1,9 @@
+# Python
+**/.venv/
+**/__pycache__/
+*.py[cod]
+.env
+
+# Flutter
+.dart_tool/
+build/
